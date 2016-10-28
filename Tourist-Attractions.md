@@ -20,6 +20,7 @@ The **image below** shows that the extension provides the addition of **a new pr
 * the **new** _ArtificialCulturalAttraction_ Class as a **Subclass** of _TouristAttraction_, that indicates a man-made tourist attraction;
 * the **new** _NaturalAttraction_ Class as a **Subclass** of _TouristAttraction_, that indicates a natural tourist attraction such as a lake or a mountain;
 * the **new** _OwnershipType_ Class as a **Subclass** of _Enumeration_, that is a legal designation for the ownership of an item and can be private or public.
+
 [[/images/schemaorg_tourist_attraction_pt11.jpg|first scheme]]
 
 ### The artificial and cultural attractions
@@ -49,6 +50,7 @@ To the **Museum** Class the extension adds:
 * **two new property** that are _collectionsArtisticalMovement_ and _collectionsTemporalCoverage_ and refer respectively to the artistical movement and the historical period of the collection of the museum;
 * a **new object property** that is _ownership_ and has _OwnershipType_ Class as range;
 * **eleven Subclasses**, of which **ten new** Classes that are _ScienceMuseum_, _SectorMuseum_, _ObservatoryOrPlanetarium_, _HistoricMuseum_, _NaturalHistoryMuseum_, _EthonographicMuseum_, _ChildrensMuseum_, _ArtMuseum_, _ArchitecturalMuseum_ and _ArchaeologicalMuseum_, and **an existing** Schema.org Classes that is _ArtGallery_.
+
 [[/images/schemaorg_tourist_attraction_pt21.jpg|second scheme]]
 
 ### The natural attractions
@@ -60,6 +62,7 @@ The new Class has **seven Subclasses**:
 The extension adds to the _Park_ Class **three new Subclasses** that are _NatureReserve_, _RegionalPark_ and _NationalPark_.
 
 The extension provides for the _Garden_ Class **a new property** that is _historicalPeriod_, and the **two new object property** _ownership_, that has _OwnershipType_ as range, and _builder_ that has Schema.org Classes _Person_ or _Organization_ as range.
+
 [[/images/schemaorg_tourist_attraction_pt31.jpg|third scheme]]
 
 
