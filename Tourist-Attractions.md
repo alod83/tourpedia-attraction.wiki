@@ -9,7 +9,7 @@ The file "TouristAttraction.owl" is an ontology of tourist attraction created wi
 ##  Schema.org proposed extension
 We are also working to a **proposed extension** for the _Schema.org_ project in order to involve the web semantic annotation of tourism.
 
-The _schemaorg_extension_ dir contains an _owl_ version of the extension created with _Protégé_, that is "schemaorgTouristAttraction.owl".
+The _ontology_ dir contains an _owl_ version of the extension created with _Protégé_, that is "schemaorgTouristAttraction.owl".
 
 The whole extension has been published [here](http://tourism.sdo-touristattr-extension.appspot.com/TouristAttraction).
 
