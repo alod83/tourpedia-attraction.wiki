@@ -19,5 +19,5 @@ The first scheme shows that the extension provides the addition of **a new prope
 * the **new** _ArtificialCulturalAttraction_ Class as a **Subclass** of _TouristAttraction_, that indicates a man-made tourist attraction;
 * the **new** _NaturalAttraction_ Class as a **Subclass** of _TouristAttraction_, that indicates a natural tourist attraction such as a lake or a mountain;
 * the **new** _OwnershipType_ Class as a **Subclass** of _Enumeration_, that is a legal designation for the ownership of an item and can be private or public.
-[[/images/path/to/schemaorg_tourist_attraction_pt1.pdf|ALT TEXT]]
+[[/images/path/to/schemaorg_tourist_attraction_pt1.pdf|scheme]]
 
